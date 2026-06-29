@@ -1,0 +1,54 @@
+{
+  "licenses": [
+    {
+      "id": "6ac70xcp6",
+      "key": "LOV3-8ZH0-P5FE-PJB2",
+      "email": "andre.lalves@souunit.com.br",
+      "hwid": "daac0c8a-1e64-445d-ab59-7ab357de92c8",
+      "plan": "Mensal",
+      "status": "active",
+      "expires_at": "2026-07-29T04:36:50.965Z",
+      "created_at": "2026-06-29T04:36:50.965Z"
+    },
+    {
+      "id": "x8w6almf3",
+      "key": "LOV3-ZSE5-W9AW-AL0W",
+      "email": "LUIZKUGERT",
+      "hwid": null,
+      "plan": "Mensal",
+      "status": "active",
+      "expires_at": "2026-07-29T05:38:04.627Z",
+      "created_at": "2026-06-29T05:38:04.629Z"
+    },
+    {
+      "id": "b7che34zl",
+      "key": "LOV3-XZVP-W7WP-KB2S",
+      "email": "victor castro",
+      "hwid": null,
+      "plan": "Mensal",
+      "status": "active",
+      "expires_at": "2026-07-29T06:06:10.763Z",
+      "created_at": "2026-06-29T06:06:10.764Z"
+    },
+    {
+      "id": "0l8takuje",
+      "key": "LOV3-7I1K-WMV2-DY74",
+      "email": "jake",
+      "hwid": null,
+      "plan": "Mensal",
+      "status": "active",
+      "expires_at": "2026-07-29T07:26:05.287Z",
+      "created_at": "2026-06-29T07:26:05.290Z"
+    },
+    {
+      "id": "0uzb12kju",
+      "key": "LOV3-IYDY-IEPM-ILR8",
+      "email": "Luanfreib",
+      "hwid": null,
+      "plan": "Mensal",
+      "status": "active",
+      "expires_at": "2026-07-29T09:22:05.743Z",
+      "created_at": "2026-06-29T09:22:05.745Z"
+    }
+  ]
+}
